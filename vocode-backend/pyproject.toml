@@ -1,0 +1,13 @@
+[project]
+name = "vocode-backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.111.1",
+    "google-cloud-texttospeech>=2.33.0",
+    "llama-cpp-python>=0.3.16",
+    "uvicorn>=0.30.6",
+    "vocode>=0.1.113",
+]
